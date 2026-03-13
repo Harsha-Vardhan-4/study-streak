@@ -83,7 +83,7 @@ export default function Home() {
     <div className="min-h-screen bg-[#0F172A] text-white p-10">
 
       <h1 className="text-4xl font-bold text-center mb-12">
-        📚 Daily Learning Streak Tracker
+        Study Tracker Dashboard
       </h1>
 
       <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
@@ -91,11 +91,11 @@ export default function Home() {
         <motion.div
           animate={{ scale: [1, 1.05, 1] }}
           transition={{ duration: 1.5, repeat: Infinity }}
-          className="bg-slate-800/60 backdrop-blur-lg p-6 rounded-xl shadow-xl text-center"
+          className="bg-blue-800/60 backdrop-blur-lg p-6 rounded-xl shadow-xl text-center"
         >
-          <Flame className="mx-auto text-orange-400 mb-3" size={40} />
+          <Flame className="mx-auto text-blue-400 mb-3" size={40} />
           <h2 className="text-lg text-gray-300">Current Streak</h2>
-          <p className="text-4xl font-bold text-orange-400">{streak}</p>
+          <p className="text-4xl font-bold text-blue-400">{streak}</p>
         </motion.div>
 
         <div className="bg-slate-800/60 backdrop-blur-lg p-6 rounded-xl shadow-xl text-center">
@@ -104,10 +104,10 @@ export default function Home() {
           <p className="text-4xl font-bold text-blue-400">{totalDays}</p>
         </div>
 
-        <div className="bg-slate-800/60 backdrop-blur-lg p-6 rounded-xl shadow-xl text-center">
-          <CalendarDays className="mx-auto text-green-400 mb-3" size={40} />
+        <div className="bg-blue-800/60 backdrop-blur-lg p-6 rounded-xl shadow-xl text-center">
+          <CalendarDays className="mx-auto text-blue-400 mb-3" size={40} />
           <h2 className="text-lg text-gray-300">Last Studied</h2>
-          <p className="text-lg text-green-400">{lastDate ?? "Never"}</p>
+          <p className="text-lg text-blue-400">{lastDate ?? "Never"}</p>
         </div>
 
       </div>
@@ -131,7 +131,7 @@ export default function Home() {
               cx="80"
               cy="80"
               r="70"
-              stroke="#22c55e"
+              stroke="#3b82f6"
               strokeWidth="12"
               fill="transparent"
               strokeDasharray={440}
@@ -153,7 +153,7 @@ export default function Home() {
 
         <button
           onClick={markStudy}
-          className="bg-gradient-to-r from-green-500 to-emerald-600 px-8 py-3 rounded-xl font-semibold shadow-lg hover:scale-105 transition"
+          className="bg-gradient-to-r from-orange-500 to-red-500 px-8 py-3 rounded-xl font-semibold shadow-lg hover:scale-105 transition"
         >
           I Studied Today
         </button>

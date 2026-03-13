@@ -42,8 +42,8 @@ export default function Heatmap() {
               title={day}
               className={`w-6 h-6 rounded-sm ${
                 studied
-                  ? "bg-green-500"
-                  : "bg-slate-700"
+                  ? "bg-blue-500"
+                  : "bg-gray-300"
               }`}
             ></div>
 
