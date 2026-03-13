@@ -1,4 +1,4 @@
-# Daily Learning Streak Tracker
+# Study Streak Tracker
 
 ## Project Overview
 This is a full stack web application that helps students track their daily study streak.
